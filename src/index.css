@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+body {
+  background-color: #FAF8F5; /* Warm cream milk white default */
+  color: #333333;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+@media print {
+  /* Suppress index layout elements */
+  #root, 
+  #app-root-container, 
+  body > div:not(#print-book-wrapper),
+  header, 
+  footer, 
+  nav, 
+  button, 
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #FFF !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Make sure print-book-wrapper is visible */
+  #print-book-wrapper {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .print-page {
+    width: 210mm !important;
+    height: 210mm !important; /* Perfect 1:1 square printable sheets */
+    page-break-after: always !important;
+    break-after: page !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    padding: 20mm !important;
+    box-sizing: border-box !important;
+    background-color: #FDFBF7 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}

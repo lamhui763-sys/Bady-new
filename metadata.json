@@ -1,0 +1,8 @@
+{
+  "name": "My First Body Cognition Book",
+  "description": "Bilingual (Chinese-English) early learning interactive picture book about body parts for toddlers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
